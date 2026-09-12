@@ -1,0 +1,4 @@
+Status,Customer_Count,Avg_Historical_Spend,Avg_Predicted_LTV,Avg_Recency_Days
+High Risk,29,266.05,382.57,148.6
+Low Risk,356,1581.11,2269.67,69.2
+Medium Risk,115,1003.97,1475.46,140.6
